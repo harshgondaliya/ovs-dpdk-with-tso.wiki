@@ -4,7 +4,7 @@
 **Installations for OvS-DPDK**
 * Overview
 * Install DPDK
-* Install & Set up OvS with DPDK
+* Install & Configure OvS with DPDK
 
 **Create VMs using KVM-QEMU**
 * Install KVM-QEMU
