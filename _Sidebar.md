@@ -9,7 +9,6 @@
 * [Create OvS-DPDK bridge with vhostuser ports](https://github.com/harshgondaliya/ovs-dpdk-with-tso/wiki/Create-OvS-DPDK-bridge-with-vhostuser-ports)  
 
 **Create & Configure VMs**
-
 * [Create VMs using KVM-QEMU](https://github.com/harshgondaliya/ovs-dpdk-with-tso/wiki/Create-VMs-using-KVM-QEMU)
 * [Configure VMs using libvirt](https://github.com/harshgondaliya/ovs-dpdk-with-tso/wiki/Configure-VMs-using-libvirt)
 
