@@ -23,5 +23,5 @@
    root@SDCLAB04:/usr/local/src/ovs-dpdk-with-tso/dpdk-stable-18.11.2# cd x86_64-native-linuxapp-gcc/
    root@SDCLAB04:/usr/local/src/ovs-dpdk-with-tso/dpdk-stable-18.11.2/x86_64-native-linuxapp-gcc#
    ```
-**Now move on the installation steps at [Install & Configure OvS-DPDK](https://github.com/harshgondaliya/ovs-dpdk-with-tso/wiki/Install-&-Configure-OvS-with-DPDK) page**.
+**Now move on the installation steps at [Install KVM-QEMU](https://github.com/harshgondaliya/ovs-dpdk-with-tso/wiki/Install-KVM-QEMU) page**.
 
