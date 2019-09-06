@@ -8,7 +8,7 @@
 
 **Create VMs using KVM-QEMU**
 * Install KVM-QEMU
-* Create VMs
+* Create VMs using KVM-QEMU
 * Configure VMs using libvirt
 
 **Performance Results**
