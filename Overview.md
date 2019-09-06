@@ -1,7 +1,9 @@
 Installations and Configurations will be done in the below-mentioned sequence to set up Inter-VM communication using OvS-DPDK.
 
-You can clone or download a zip of this repository and then proceed to the further steps.
+Before beginning the installation steps, clone this repository at `/usr/local/src/` directory:  
+`git clone https://github.com/harshgondaliya/ovs-dpdk-with-tso.git`
 
+Now move on to the following steps:
 1. [Install DPDK](https://github.com/harshgondaliya/ovs-dpdk-with-tso/wiki/Install-DPDK)
 2. [Install & Configure OvS-DPDK](https://github.com/harshgondaliya/ovs-dpdk-with-tso/wiki/Install-&-Configure-OvS-with-DPDK)
 3. [Install KVM-QEMU](https://github.com/harshgondaliya/ovs-dpdk-with-tso/wiki/Install-KVM-QEMU)
