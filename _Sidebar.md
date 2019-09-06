@@ -4,7 +4,9 @@
 **Installations for OvS-DPDK**
 * [Overview]()
 * [Install DPDK](https://github.com/harshgondaliya/ovs-dpdk-with-tso/wiki/Install-DPDK)
-* [Install & Configure OvS-DPDK](https://github.com/harshgondaliya/ovs-dpdk-with-tso/wiki/Install-&-Configure-OvS-with-DPDK)
+* [Install & Configure OvS-DPDK](https://github.com/harshgondaliya/ovs-dpdk-with-tso/wiki/Install-&-Configure-OvS-with-DPDK)  
+
+**Create & Configure VMs**
 
 * [Install KVM-QEMU](https://github.com/harshgondaliya/ovs-dpdk-with-tso/wiki/Install-KVM-QEMU)
 * [Create VMs using KVM-QEMU](https://github.com/harshgondaliya/ovs-dpdk-with-tso/wiki/Create-VMs-using-KVM-QEMU)
