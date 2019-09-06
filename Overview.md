@@ -5,7 +5,7 @@ Before beginning the installation steps, clone this repository at `/usr/local/sr
 
 Now move on to the following steps:
 1. [Install DPDK](https://github.com/harshgondaliya/ovs-dpdk-with-tso/wiki/Install-DPDK)
-2. [Install & Configure OvS-DPDK](https://github.com/harshgondaliya/ovs-dpdk-with-tso/wiki/Install-&-Configure-OvS-with-DPDK)
-3. [Install KVM-QEMU](https://github.com/harshgondaliya/ovs-dpdk-with-tso/wiki/Install-KVM-QEMU)
+2. [Install KVM-QEMU](https://github.com/harshgondaliya/ovs-dpdk-with-tso/wiki/Install-KVM-QEMU)
+3. [Install & Configure OvS-DPDK](https://github.com/harshgondaliya/ovs-dpdk-with-tso/wiki/Install-&-Configure-OvS-with-DPDK)
 4. [Create VMs using KVM-QEMU](https://github.com/harshgondaliya/ovs-dpdk-with-tso/wiki/Create-VMs-using-KVM-QEMU)
 5. [Configure VMs using libvirt](https://github.com/harshgondaliya/ovs-dpdk-with-tso/wiki/Configure-VMs-using-libvirt)
