@@ -8,7 +8,7 @@
    ```
    root@SDCLAB04:/usr/local/src/ovs-dpdk-with-tso/patched-ovs# sudo ln -s /etc/apparmor.d/usr.sbin.libvirtd /etc/apparmor.d/disable/usr.sbin.libvirtd
    ```
-3. In `/etc/libvirt/qemu.conf` add/edit the following lines uncomment/add these lines:
+3. In `/etc/libvirt/qemu.conf` uncomment/add these lines:
    ```
    user = "root"
    group = "root"
@@ -86,7 +86,7 @@
    --remote=db:Open_vSwitch,Open_vSwitch,manager_options \
    --pidfile --detach
    ```
-**Note**: Whenever any change is done to DPDK parameters, Step 14 & 15 needs to be executed. Only after that changes will appear in OvS.
+**Note**: Whenever any change is done to DPDK parameters, Step 14 & 15 needs to be executed. Only after executing those steps, changes will appear in OvS.
 
 **Now move on the installation steps at [Create OvS-DPDK bridge with vhostuser ports
 ](https://github.com/harshgondaliya/ovs-dpdk-with-tso/wiki/Create-OvS-DPDK-bridge-with-vhostuser-ports) page**.
