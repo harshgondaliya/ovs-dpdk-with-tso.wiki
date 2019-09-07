@@ -1,4 +1,4 @@
-Qperf tool was used to measure the bandwidth and latency for Inter-VM communication through OvS and OvS-DPDK bridge. Bandwidth & Latency measurements were done for both TCP and UDP Connections.
+Qperf tool was used to measure the bandwidth and latency for Inter-VM communication through OvS and OvS-DPDK bridge. Measurements were done for both TCP and UDP Connections.
 
 As compared with OvS bridge, the following performance enhancements were seen while using OvS-DPDK bridge:  
 
