@@ -7,7 +7,7 @@
 
    ``root@SDCLAB04:/usr/local/src# cd ovs-dpdk-with-tso/dpdk-stable-18.11.2/``
 
-3. Install the libnuma-dev package as it is required for DPDK  
+3. Install the `libnuma-dev` package as it is required for DPDK  
 
    `root@SDCLAB04:/usr/local/src/ovs-dpdk-with-tso/dpdk-stable-18.11.2# apt-get install libnuma-dev`
 
@@ -15,8 +15,10 @@
     
    `root@SDCLAB04:/usr/local/src/ovs-dpdk-with-tso/dpdk-stable-18.11.2# make install T=x86_64-native-linuxapp-gcc DESTDIR=install`
 
-5. Check if the installation was successful and a directory named x86_64-native-linuxapp-gcc has been created within the dpdk-stable-18.11.2 parent directory.
+5. Check if the installation was successful and a directory named `x86_64-native-linuxapp-gcc` has been created within the `dpdk-stable-18.11.2` parent directory.
    ```
+   .....
+   .....
    Build complete [x86_64-native-linuxapp-gcc]
    ================== Installing install/
    Installation in install/ complete
