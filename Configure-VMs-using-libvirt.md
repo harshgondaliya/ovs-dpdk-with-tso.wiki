@@ -261,4 +261,4 @@ Repeat the same steps to configure and start VM2.
 </domain>
 ```
 
-**You can find the bandwidth & latency measurements obtained for this experiment at [Bandwidth & Latency Results](https://github.com/harshgondaliya/ovs-dpdk-with-tso/wiki/Bandwidth-&-Latency-Results) page**.
+**You can find the throughput & latency measurements obtained for this experiment at [Throughput & Latency Results](https://github.com/harshgondaliya/ovs-dpdk-with-tso/wiki/Throughput-&-Latency-Results) page**.
