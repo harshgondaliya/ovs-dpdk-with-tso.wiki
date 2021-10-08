@@ -13,4 +13,4 @@
 * [Configure VMs using libvirt](https://github.com/harshgondaliya/ovs-dpdk-with-tso/wiki/Configure-VMs-using-libvirt)
 
 **Performance Results**
-* [Throughput & Latency Results](https://github.com/harshgondaliya/ovs-dpdk-with-tso/wiki/Bandwidth-&-Latency-Results)
+* [Throughput & Latency Results](https://github.com/harshgondaliya/ovs-dpdk-with-tso/wiki/Throughput-&-Latency-Results)
